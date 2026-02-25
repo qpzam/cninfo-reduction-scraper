@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.log
+
+# 输出报表（本地生成，不入库）
+reports/*.xlsx
+
+# 日志文件
+logs/*.log
+logs/*.log.*
